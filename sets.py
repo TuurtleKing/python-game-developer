@@ -1,0 +1,15 @@
+numbers=[12,32,21,21,42,54,65,12,45,65,45,6,4,6,4,4,]
+change=set(numbers)
+print(change)
+print(type(change))
+num={323,23,232,23,232,323}
+print(num)
+print(type(num))
+num.add(88)
+print(num)
+num.remove(88)
+print(num)
+num.discard(58)
+print(num)
+fruits={"oranges","strawberrys","apples","mango"}
+citrusfruits={"oranges","pamelos",}
